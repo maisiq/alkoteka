@@ -1,0 +1,11 @@
+[project]
+name = "py-alko-parser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.12.5",
+    "scrapy-rotating-proxies>=0.6.2",
+    "scrapy>=2.13.4",
+]
